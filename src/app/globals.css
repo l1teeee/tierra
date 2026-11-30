@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #fbf7f1;
+  --ink: #9c4421;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+}

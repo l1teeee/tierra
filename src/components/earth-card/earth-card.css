@@ -1,0 +1,16 @@
+.earth-card {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.earth-card .ink { fill: var(--ink); }
+.earth-card .paper { fill: var(--paper); }
+.earth-card .ink-line { fill: none; stroke: var(--ink); }
+.earth-card .paper-line { fill: none; stroke: var(--paper); }
+
+.earth-card .card-frame {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
